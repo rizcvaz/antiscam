@@ -1,0 +1,24 @@
+
+@import "tailwindcss";
+
+
+.bg-neoBg { background: #f5f0eb; }
+.bg-neoCard { background: #ffffff; }
+.bg-neoYellow { background: #f5a623; }
+.bg-neoGreen { background: #4CAF50; }
+.bg-neoRed { background: #e74c3c; }
+.bg-neoDark { background: #2d2d2d; }
+
+
+.shadow-neo-black {
+  box-shadow: 6px 6px 0px 0px #1a1a1a;
+}
+.shadow-neo-black-lg {
+  box-shadow: 8px 8px 0px 0px #1a1a1a;
+}
+.shadow-neo-sm {
+  box-shadow: 4px 4px 0px 0px #1a1a1a;
+}
+.shadow-neo-white {
+  box-shadow: 4px 4px 0px 0px #ffffff;
+}
